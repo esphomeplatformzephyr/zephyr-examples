@@ -143,7 +143,7 @@ ota:
     # here (unlike the XIAO nRF52840, whose transport this component was
     # originally written against). Shares the physical UART the logger
     # already uses; the mcumgr SMP framing tolerates interleaved log noise.
-    hardware_uart: UART0
+    hardware_uart: UART20
 
 zigbee:
   model: zigbee_test

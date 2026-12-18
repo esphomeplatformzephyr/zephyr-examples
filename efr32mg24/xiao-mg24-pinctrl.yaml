@@ -14,8 +14,8 @@ logger:
 
 uart:
   - id: uart1_loop
-    # UART1=eusart1 TX: PC6, RX: PC7, wired together for testing
-    port: UART1
+    # EUSART1 TX: PC6, RX: PC7, wired together for testing
+    port: EUSART1
     baud_rate: 115200
     debug:
       direction: BOTH

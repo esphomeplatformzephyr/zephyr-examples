@@ -16,14 +16,14 @@ nxp:
 
 logger:
   level: VERBOSE
-  # Default UART0 = &flexcomm4_lpuart4, the MCU-Link serial port.
+  # Default FLEXCOMM4_LPUART4, the MCU-Link serial port.
   # uncomment if you want logging through the MCU USB port instead of MCU-Link USB port
 #  hardware_uart: USB_CDC
 
 uart:
   - id: uart_loop
-    # &flexcomm2_lpuart2 TX: P4_2, RX: P4_3, wired together for testing
-    port: "&flexcomm2_lpuart2"
+    # FLEXCOMM2_LPUART2 TX: P4_2, RX: P4_3, wired together for testing
+    port: FLEXCOMM2_LPUART2
     baud_rate: 115200
     debug:
       direction: BOTH

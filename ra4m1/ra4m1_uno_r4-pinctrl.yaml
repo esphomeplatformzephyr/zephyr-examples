@@ -30,7 +30,7 @@ renesas:
         };
 
 logger:
-  # default console is UART0 = &uart2 -- no hardware_uart override needed.
+  # default console is UART2 -- no hardware_uart override needed.
   level: VERBOSE
 
 output:

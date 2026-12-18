@@ -29,7 +29,7 @@ renesas:
             };
         };
 
-# Default is UART0=&uart2
+# Default is UART2
 logger:
 
 output:

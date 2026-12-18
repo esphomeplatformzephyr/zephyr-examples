@@ -30,7 +30,7 @@ uart:
   - id: uart_loop
 #    rx_pin: P2.07  # D7
 #    tx_pin: P2.08  # D6
-    port: UART1
+    port: UART21
     baud_rate: 115200
     debug:
       direction: BOTH

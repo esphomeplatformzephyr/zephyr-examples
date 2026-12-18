@@ -46,9 +46,8 @@ logger:
   level: VERBOSE
 
 uart:
-  #UART2 = &uart1
   - id: uart2_loop
-    port: UART2
+    port: UART1
     baud_rate: 115200
     debug:
       direction: BOTH
