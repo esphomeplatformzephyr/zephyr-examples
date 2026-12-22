@@ -10,7 +10,7 @@ esp32:
 
 logger:
   level: VERBOSE
-  #hardware_uart: UART0 # monitor via UART pins
+  hardware_uart: USB_SERIAL_JTAG
 
 wifi:
   fast_connect: true

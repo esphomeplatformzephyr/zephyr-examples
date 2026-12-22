@@ -25,7 +25,7 @@ stm32:
   board: xiao_stm32c5
 
 logger:
-  level: DEBUG
+  level: VERBOSE
 
 output:
   - platform: gpio
